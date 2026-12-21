@@ -1,0 +1,17 @@
+{
+  "name": "docs-night-crew",
+  "version": "0.1.0",
+  "description": "Two-agent overnight crew that audits repo docs for broken links and TODO debt, checkpoints every step, and leaves a morning report.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/shift.mjs start pass sample-target",
+    "overnight": "node src/shift.mjs overnight --hours 6.1 --interval-min 1 .",
+    "drill": "PAUSE_FOR_DRILL=1 node src/shift.mjs start recovery-demo sample-target",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0"
+  }
+}

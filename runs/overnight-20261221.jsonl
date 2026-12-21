@@ -1,0 +1,2 @@
+{"ts":"2026-12-21T16:41:53.804Z","runId":"overnight-20261221","mode":"local-fallback","event":"overnight.start","target":"/home/hatch/workspace/night-shift-20261222/docs-night-crew","plannedHours":6.1,"intervalMin":1,"pid":8379}
+{"ts":"2026-12-21T16:41:53.811Z","runId":"overnight-20261221","mode":"local-fallback","event":"overnight.cycle","cycle":1,"elapsedMin":0,"filesScanned":14,"brokenLinks":2,"todos":12,"hasReadme":true,"hasLicense":true}

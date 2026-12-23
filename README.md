@@ -89,3 +89,20 @@ zero-finding summaries. The deterministic core has no dependencies.
 Built with AI assistance during the hackathon window; design, evidence
 rules and final code reviewed and tested by the entrant. Tirion/Omega
 usage is stated above exactly as far as it has actually run.
+
+## Submission status (2026-12-23)
+
+- **Omega run**: real `mode:"omega"` pass in `runs/omega-probe-20261223.jsonl`
+  (inspector + reviewer succeeded, checkpointed every step).
+- **Pull-the-plug**: `kill -9` mid-inspect, then `resume` — see
+  `runs/recovery-20261223.jsonl` (`alreadyDone:["collect"]`, no re-run).
+- **Tirion**: headless session transcript in
+  `docs/tirion-session-20261223.jsonl`; it added the sample-target test
+  in `tests/audit.test.mjs` (4/4 tests pass).
+- **Overnight log**: `runs/overnight-20261223.jsonl`, started
+  2026-12-23 11:23 CST, 6.1 h planned, one timestamped cycle per minute,
+  full Omega crew pass every 15 cycles.
+- **Demo video**: `demo-video.mp4` (2:52) — report, Tirion edit, Omega
+  run, pull-the-plug, overnight log.
+- **SonarQube Cloud**: `sonar-project.properties` +
+  `.github/workflows/sonar.yml` ready; project import pending account login.

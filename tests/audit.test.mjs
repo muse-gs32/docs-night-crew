@@ -29,6 +29,16 @@ test("collects TODO/FIXME debt and root file presence", async () => {
   assert.equal(ev.hasLicense, false);
 });
 
+test("audits sample-target: no license and both TODO/FIXME markers", async () => {
+  const ev = await collectEvidence("sample-target");
+  assert.equal(ev.hasLicense, false);
+  assert.equal(ev.todos.length, 2);
+  assert.deepEqual(
+    ev.todos.map((t) => t.kind),
+    ["TODO", "FIXME"],
+  );
+});
+
 test("summary states counts plainly, including zero", async () => {
   const dir = await mkdtemp(path.join(tmpdir(), "night-crew-"));
   await writeFile(path.join(dir, "README.md"), "# clean\n");

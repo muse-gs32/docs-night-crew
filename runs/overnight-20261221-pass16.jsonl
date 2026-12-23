@@ -1,0 +1,5 @@
+{"ts":"2026-12-21T16:56:54.107Z","runId":"overnight-20261221-pass16","mode":"local-fallback","event":"pass.start","target":"/home/hatch/workspace/night-shift-20261222/docs-night-crew","alreadyDone":[]}
+{"ts":"2026-12-21T16:56:54.110Z","runId":"overnight-20261221-pass16","mode":"local-fallback","event":"step.done","step":"collect","brokenLinks":2,"todos":12}
+{"ts":"2026-12-21T16:56:54.111Z","runId":"overnight-20261221-pass16","mode":"local-fallback","event":"step.done","step":"inspect"}
+{"ts":"2026-12-21T16:56:54.112Z","runId":"overnight-20261221-pass16","mode":"local-fallback","event":"step.done","step":"review"}
+{"ts":"2026-12-21T16:56:54.112Z","runId":"overnight-20261221-pass16","mode":"local-fallback","event":"pass.done","report":"runs/overnight-20261221-pass16.md"}

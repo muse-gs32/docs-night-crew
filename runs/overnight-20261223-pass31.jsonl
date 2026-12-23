@@ -1,0 +1,9 @@
+{"ts":"2026-12-23T03:53:28.823Z","runId":"overnight-20261223-pass31","mode":"omega","event":"pass.start","target":"/home/hatch/workspace/night-shift-20261222/docs-night-crew","alreadyDone":[]}
+{"ts":"2026-12-23T03:53:28.826Z","runId":"overnight-20261223-pass31","mode":"omega","event":"step.done","step":"collect","brokenLinks":2,"todos":14}
+{"ts":"2026-12-23T03:53:28.830Z","runId":"overnight-20261223-pass31","mode":"omega","event":"omega.checkpointed","completed":["input"],"next":["inspect"]}
+{"ts":"2026-12-23T03:53:39.152Z","runId":"overnight-20261223-pass31","mode":"omega","event":"omega.checkpointed","completed":["input","inspect"],"next":["review"]}
+{"ts":"2026-12-23T03:53:41.509Z","runId":"overnight-20261223-pass31","mode":"omega","event":"omega.checkpointed","completed":["input","inspect","review"],"next":["final"]}
+{"ts":"2026-12-23T03:53:41.511Z","runId":"overnight-20261223-pass31","mode":"omega","event":"omega.checkpointed","completed":["input","inspect","review","final"],"next":[]}
+{"ts":"2026-12-23T03:53:41.512Z","runId":"overnight-20261223-pass31","mode":"omega","event":"omega.checkpointed","completed":["input","inspect","review","final"],"next":[]}
+{"ts":"2026-12-23T03:53:41.513Z","runId":"overnight-20261223-pass31","mode":"omega","event":"step.done","step":"omega-crew","status":"succeeded"}
+{"ts":"2026-12-23T03:53:41.514Z","runId":"overnight-20261223-pass31","mode":"omega","event":"pass.done","report":"runs/overnight-20261223-pass31.md"}

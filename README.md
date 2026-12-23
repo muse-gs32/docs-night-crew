@@ -79,10 +79,12 @@ zero-finding summaries. The deterministic core has no dependencies.
 - [x] Deterministic audit core + tests
 - [x] Checkpoint/resume, pull-the-plug verified locally
 - [x] Overnight logger (real timestamps, started during the event)
-- [ ] Omega live run — code follows the Future AGI crash-resume docs;
-      needs `npm install` + a model (`NIGHT_MODEL`) on the run machine
-- [ ] Tirion session in the demo video
-- [ ] SonarQube Cloud quality gate link on `main`
+- [x] Omega live run — real `mode:"omega"` passes in
+      `runs/omega-probe-20261223.jsonl` and the overnight pass reports
+- [x] Tirion session in the demo video (`demo-video.mp4`, transcript in
+      `docs/tirion-session-20261223.jsonl`)
+- [x] SonarQube Cloud quality gate **Passed** on `main`:
+      https://sonarcloud.io/summary/overall?id=muse-gs32_docs-night-crew&branch=main
 
 ## AI tools
 
@@ -100,9 +102,14 @@ usage is stated above exactly as far as it has actually run.
   `docs/tirion-session-20261223.jsonl`; it added the sample-target test
   in `tests/audit.test.mjs` (4/4 tests pass).
 - **Overnight log**: `runs/overnight-20261223.jsonl`, started
-  2026-12-23 11:23 CST, 6.1 h planned, one timestamped cycle per minute,
-  full Omega crew pass every 15 cycles.
+  2026-12-23 11:23 CST, one timestamped cycle per minute, full Omega
+  crew pass every 15 cycles. Honest break: the first process died after
+  cycle 39 (2026-12-23 12:01 CST); it was restarted 2026-12-23
+  14:53 CST (new `overnight.start` line in the same log, cycle counter
+  restarts at 1) and runs 6.1 h from the restart. No timestamps were
+  backfilled — the gap is visible in the log.
 - **Demo video**: `demo-video.mp4` (2:52) — report, Tirion edit, Omega
   run, pull-the-plug, overnight log.
-- **SonarQube Cloud**: `sonar-project.properties` +
-  `.github/workflows/sonar.yml` ready; project import pending account login.
+- **SonarQube Cloud**: quality gate **Passed** on `main` (Sonar way,
+  0 issues, 0.0% duplication):
+  https://sonarcloud.io/summary/overall?id=muse-gs32_docs-night-crew&branch=main

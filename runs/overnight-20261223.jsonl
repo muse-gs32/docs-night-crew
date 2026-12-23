@@ -290,3 +290,7 @@
 {"ts":"2026-12-23T17:51:17.776Z","runId":"overnight-20261223","mode":"omega","event":"overnight.cycle","cycle":91,"elapsedMin":90,"filesScanned":18,"brokenLinks":2,"todos":14,"hasReadme":true,"hasLicense":true}
 {"ts":"2026-12-23T17:52:19.989Z","runId":"overnight-20261223","mode":"omega","event":"overnight.cycle","cycle":92,"elapsedMin":91,"filesScanned":18,"brokenLinks":2,"todos":14,"hasReadme":true,"hasLicense":true}
 {"ts":"2026-12-23T17:53:20.102Z","runId":"overnight-20261223","mode":"omega","event":"overnight.cycle","cycle":93,"elapsedMin":92,"filesScanned":18,"brokenLinks":2,"todos":14,"hasReadme":true,"hasLicense":true}
+{"ts":"2026-12-23T18:03:50.359Z","runId":"overnight-20261223","mode":"omega","event":"overnight.start","target":"/home/hatch/workspace/night-shift-20261222/docs-night-crew","plannedHours":4,"intervalMin":1,"pid":5683}
+{"ts":"2026-12-23T18:03:50.396Z","runId":"overnight-20261223","mode":"omega","event":"overnight.cycle","cycle":1,"elapsedMin":0,"filesScanned":18,"brokenLinks":2,"todos":14,"hasReadme":true,"hasLicense":true}
+{"ts":"2026-12-23T18:18:42.684Z","runId":"overnight-20261223","mode":"omega","event":"overnight.start","target":"/home/hatch/workspace/night-shift-20261222/docs-night-crew","plannedHours":4,"intervalMin":1,"pid":11020}
+{"ts":"2026-12-23T18:18:42.740Z","runId":"overnight-20261223","mode":"omega","event":"overnight.cycle","cycle":1,"elapsedMin":0,"filesScanned":18,"brokenLinks":2,"todos":14,"hasReadme":true,"hasLicense":true}
